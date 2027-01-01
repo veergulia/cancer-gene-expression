@@ -32,6 +32,8 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 model = LogisticRegression(max_iter=5000)
 model.fit(X_train, y_train)
+print("Train accuracy:", model.score(X_train, y_train))
+print("Test accuracy:", model.score(X_test, y_test))
 predictions = model.predict(X_test)
 
 print(classification_report(y_test, predictions))
