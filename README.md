@@ -47,4 +47,4 @@ The model correctly identified **160 of 161 test tumors (99.4%)**. Its one mista
 
 Dataset: Fiorini, S. (2016). *gene expression cancer RNA-Seq*. UCI Machine Learning Repository. https://doi.org/10.24432/C5R88H
 
-I used an AI assistant for guidance on the code and this README.
+I used an AI assistant to format this README.
